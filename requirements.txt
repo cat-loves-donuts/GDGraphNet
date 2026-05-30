@@ -1,0 +1,12 @@
+torch==2.4.1+cu121
+torch-geometric==2.5.3
+pandas==2.2.2
+numpy==1.26.3
+scipy==1.14.1
+scikit-learn==1.5.1
+tqdm==4.66.5
+wandb==0.17.9
+geopandas==1.0.1
+matplotlib==3.9.2
+plotly==6.0.0
+clustergram==0.8.1
